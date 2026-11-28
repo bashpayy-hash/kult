@@ -4,6 +4,7 @@ import { getDict } from "@/lib/i18n";
 import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
 import { Rail, VenueCard } from "@/components/VenueCard";
 import { Plate } from "@/components/Plate";
+import { MarkLine } from "@/components/Logo";
 import { listedCategories, listVenues, nextFreeSlots } from "@/lib/venueData";
 import { almatyNowMinutes, almatyToday, formatDay } from "@/lib/format";
 import { clock } from "@/lib/booking";
@@ -280,7 +281,11 @@ export default async function Overview({ searchParams }: { searchParams: Promise
               <Plate src={CLUB_COVER.src} srcSet={CLUB_COVER.srcSet} sizes="(min-width: 768px) 28vw, 80vw" bg={CLUB_COVER.bg} />
             </div>
             <div className="reveal max-w-[34rem]" style={{ ["--c" as string]: 1 }}>
-              <p className="text-[13px] font-medium tracking-[0.02em] text-paper-ink-3">{C.clubLabel}</p>
+              {/* «Ауысу», the mark for paper (28 Nov 2026): its tip leaves the square as a line. */}
+              <p className="flex items-center gap-2.5 text-[13px] font-medium tracking-[0.02em] text-paper-ink-3">
+                <MarkLine size={26} className="text-paper-ink" />
+                {C.clubLabel}
+              </p>
               <h2 id="club" className="mt-2 text-[32px] text-paper-ink md:text-[44px]">
                 {C.clubTitle}
               </h2>

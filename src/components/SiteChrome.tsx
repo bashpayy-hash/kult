@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Logo, Mark } from "./Logo";
+import { Horizon, Logo, Mark } from "./Logo";
 import { LangSwitch } from "./LangSwitch";
 import type { Dict, Lang } from "@/lib/i18n/dicts";
 
@@ -32,8 +32,9 @@ export function SiteFooter({ t, flush = false }: { t: Dict; flush?: boolean }) {
     // `flush`: the page ends on a paper band, so no dark gap before the footer.
     <footer className={`px-edge @container overflow-hidden border-t border-line pt-10 text-[14px] text-ink-3 ${flush ? "mt-0 border-t-0" : "mt-24 md:mt-32"}`}>
       <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-        <Link href="/" className="inline-flex min-h-11 items-center gap-2.5 text-ink-2" aria-label="Бөлек">
-          <Mark size={18} />
+        {/* «Көкжиек» (28 Nov 2026): the horn's tip runs out as a horizon line into the brand line. */}
+        <Link href="/" className="inline-flex min-h-11 items-center gap-1.5 text-ink-2" aria-label="Бөлек">
+          <Horizon size={22} className="-mb-0.5 text-ink-3" />
           <span>{t.brandLine}</span>
         </Link>
         <div className="flex flex-wrap gap-x-6 [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center">

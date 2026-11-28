@@ -3,6 +3,7 @@ import { getDict } from "@/lib/i18n";
 import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
 import { CLUB_COVER } from "@/lib/covers";
 import { Plate } from "@/components/Plate";
+import { MarkLine } from "@/components/Logo";
 import { MemberApplicationForm, PartnerApplicationForm } from "../_landing/ApplicationForms";
 
 export const metadata: Metadata = { title: "Клуб" };
@@ -19,6 +20,8 @@ export default async function Join() {
         <section className="bg-paper text-paper-ink" aria-labelledby="join-h1">
           <div className="px-edge grid items-center gap-8 py-10 md:grid-cols-2 md:gap-12 md:py-16">
             <div className="max-w-[34rem]">
+              {/* «Ауысу», the mark for paper (28 Nov 2026). */}
+              <MarkLine size={44} className="enter mb-5 text-paper-ink" />
               <h1 id="join-h1" className="enter text-[40px] text-paper-ink md:text-[56px]">
                 {t.catalog.joinTitle}
               </h1>

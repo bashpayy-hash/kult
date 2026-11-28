@@ -250,15 +250,13 @@ input[type="file"].field::file-selector-button {
 .plate-img { transition: transform var(--dur-card) var(--ease-out); }
 .group:hover .plate-img { transform: scale(1.035); }
 
-/* The mark: the two halves of «ө» start closed and part to the gap once per
-   page load, and part a little further under the pointer — бөлек, apart. */
-@keyframes part-up { from { transform: translateY(15px); } }
-@keyframes part-down { from { transform: translateY(-15px); } }
-.logo-mark path { transition: transform var(--dur-card) var(--ease-out); }
-.logo-mark path:first-child { animation: part-up 620ms var(--ease-out) 120ms backwards; }
-.logo-mark path:last-child { animation: part-down 620ms var(--ease-out) 120ms backwards; }
-.logo:hover .logo-mark path:first-child { transform: translateY(-10px); }
-.logo:hover .logo-mark path:last-child { transform: translateY(10px); }
+/* The mark «Сынық» (28 Nov 2026): the horn's tip, snapped off outside the
+   square, breaks away once per page load — it starts against the square and
+   moves out to its gap — and lifts a little further under the pointer.
+   Units are the mark's own (1000 = its height). */
+@keyframes tip-snap { from { transform: translate(-46px, 46px); } }
+.logo-mark .mark-tip { transition: transform var(--dur-card) var(--ease-out); animation: tip-snap 620ms var(--ease-out) 160ms backwards; }
+.logo:hover .logo-mark .mark-tip { transform: translate(22px, -22px); }
 
 /* ── Four touches from a list of «less AI-made» site ideas (23 Nov 2026,
    owner: «Да, делай тогда, что стоит сделать»). Kept: the ones that speak
@@ -299,27 +297,25 @@ input[type="file"].field::file-selector-button {
 .halftone-into-paper.from-paper { transform: scaleY(-1); }
 
 /* 4. The footer ends on the name, set huge in the ground's own tone and
-   fading out into it, like the last page of a report. The halves of «ө»
-   part as it scrolls into view, as the small mark does on load. */
+   fading out into it, like the last page of a report. The horn's tip breaks
+   away from the square as it scrolls into view, as the small mark does. */
 .footer-word {
-  display: flex; align-items: flex-end; gap: 0.06em;
+  display: flex; align-items: flex-end; gap: 0.07em;
   /* Sized to the footer's own width (it is a size container): the mark and
-     the word measure 3.35 em, so 28.5% of the width leaves a hair to spare. */
-  font-size: clamp(64px, 24vw, 440px); font-size: max(64px, 28.5cqi); font-weight: 700; line-height: 0.8; letter-spacing: -0.06em;
+     the word measure about 3.3 em, so 29% of the width leaves a hair. */
+  font-size: clamp(64px, 24vw, 440px); font-size: max(64px, 29cqi); font-weight: 700; line-height: 0.8; letter-spacing: -0.06em;
   color: var(--color-line);
   margin-bottom: -0.1em;
   -webkit-mask-image: linear-gradient(to bottom, #000 35%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 35%, transparent 100%);
   user-select: none;
 }
-.footer-word svg { width: 0.74em; height: 0.74em; flex: none; margin-bottom: 0.015em; }
-@keyframes part-up-far { from { transform: translateY(15px); } to { transform: none; } }
-@keyframes part-down-far { from { transform: translateY(-15px); } to { transform: none; } }
+.footer-word svg { height: 0.8em; width: auto; flex: none; margin-bottom: 0.01em; }
+@keyframes tip-snap-far { from { transform: translate(-70px, 70px); } to { transform: none; } }
 @supports (animation-timeline: view()) {
   /* The word sits at the very end of the page, so it never reaches the middle
-     of the screen: the halves part while it enters. */
-  .footer-word svg path:first-child { animation: part-up-far linear both; animation-timeline: view(); animation-range: entry 5% entry 75%; }
-  .footer-word svg path:last-child { animation: part-down-far linear both; animation-timeline: view(); animation-range: entry 5% entry 75%; }
+     of the screen: the tip breaks away while it enters. */
+  .footer-word svg .mark-tip { animation: tip-snap-far linear both; animation-timeline: view(); animation-range: entry 5% entry 75%; }
 }
 
 /* Map: the places drop onto the plate as it scrolls in (the plate names
@@ -406,7 +402,7 @@ input[type="file"].field::file-selector-button {
     animation-delay: 0ms !important;
     transition-duration: 1ms !important;
   }
-  .reveal, .pulse-ring, .pin > span, .footer-word svg path { animation: none !important; }
+  .reveal, .pulse-ring, .pin > span, .footer-word svg path, .logo-mark .mark-tip { animation: none !important; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
 

@@ -14,8 +14,10 @@ const font = path.join(root, "node_modules/@fontsource-variable/inter-tight/file
 const font2 = path.join(root, "node_modules/@fontsource-variable/inter-tight/files/inter-tight-cyrillic-wght-normal.woff2");
 const font3 = path.join(root, "node_modules/@fontsource-variable/inter-tight/files/inter-tight-latin-wght-normal.woff2");
 const hero = path.join(root, "public/plates/hero-1200.webp");
-const icon = await readFile(path.join(root, "src/app/icon.svg"), "utf8");
-const mark = icon.match(/<g[\s\S]*<\/g>/)[0].replace(/transform="[^"]*"/, "");
+// The mark «Сынық» (28 Nov 2026): its paths and grid from the logo file.
+const markSvg = await readFile(path.join(root, "design/logo/bolek-mark.svg"), "utf8");
+const markBox = markSvg.match(/viewBox="([^"]+)"/)[1];
+const mark = (markSvg.match(/<path [^>]*\/>/g) || []).join("");
 
 const html = `<!doctype html><html><head><style>
 @font-face { font-family: IT; src: url("file://${font3}") format("woff2"); font-weight: 100 900; unicode-range: U+0000-00FF; }
@@ -31,7 +33,7 @@ html, body { margin: 0; width: 1200px; height: 630px; background: #231917; font-
 h1 { margin: auto 0 0; font-size: 84px; line-height: 1.04; font-weight: 600; letter-spacing: -0.04em; color: #f3ead6; }
 p { margin: 22px 0 0; font-size: 26px; font-weight: 400; letter-spacing: -0.015em; color: #c9b48f; }
 </style></head><body><div class="wrap"><div class="photo"></div><div class="text">
-<div class="top"><div class="brand"><svg viewBox="0 0 256 256" width="30" height="30">${mark}</svg>бөлек, Алматы</div><div class="year">2026</div></div>
+<div class="top"><div class="brand"><svg viewBox="${markBox}" height="32" width="29" fill="#f3ead6">${mark}</svg>бөлек, Алматы</div><div class="year">2026</div></div>
 <h1>Куда пойти<br>в Алматы</h1><p>Свободные столы, время и бонусы мест</p>
 </div></div></body></html>`;
 
