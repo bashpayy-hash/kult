@@ -1,0 +1,8 @@
+[
+ {"name":"paper-band","bg":"#e9d7b5","bands":[{"y":34,"h":52,"fill":"rgba(90,63,44,0.15)"}]},
+ {"name":"paper-ros","bg":"#e9d7b5","rosettes":[{"cx":1920,"cy":0,"size":1080,"fill":"rgba(90,63,44,0.10)"}]},
+ {"name":"paper-plain","bg":"#e9d7b5"},
+ {"name":"cream-band","bg":"#f3ead6","bands":[{"y":34,"h":52,"fill":"rgba(90,63,44,0.13)"}]},
+ {"name":"oxblood-band","bg":"#8c2a1c","bands":[{"y":34,"h":52,"fill":"rgba(35,25,23,0.25)"}]},
+ {"name":"gold-band","bg":"#d1b475","bands":[{"y":34,"h":52,"fill":"rgba(90,63,44,0.20)"}]}
+]
