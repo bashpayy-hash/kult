@@ -1,0 +1,203 @@
+[
+ {
+  "name": "cover",
+  "bg": "#e9d7b5",
+  "tex": "rag"
+ },
+ {
+  "name": "benefit",
+  "bg": "#f3ead6",
+  "tex": "rag",
+  "fill": "rgba(90,63,44,0.16)",
+  "motifs": [
+   {
+    "m": "corner",
+    "x": 0,
+    "y": 0,
+    "w": 270
+   },
+   {
+    "m": "corner",
+    "x": 1650,
+    "y": 810,
+    "w": 270,
+    "rot": 180
+   }
+  ]
+ },
+ {
+  "name": "pain",
+  "bg": "#e9d7b5",
+  "tex": "rag",
+  "fill": "rgba(90,63,44,0.15)",
+  "motifs": [
+   {
+    "m": "band",
+    "dir": "h",
+    "x": 128,
+    "y": 822,
+    "th": 36,
+    "len": 1664
+   }
+  ]
+ },
+ {
+  "name": "how",
+  "bg": "#e9d7b5",
+  "tex": "rag",
+  "fill": "rgba(90,63,44,0.14)",
+  "motifs": [
+   {
+    "m": "shanyrak",
+    "x": 1230,
+    "y": 852,
+    "w": 460
+   }
+  ]
+ },
+ {
+  "name": "office",
+  "bg": "#8c2a1c",
+  "tex": "gouache",
+  "fill": "rgba(35,25,23,0.26)",
+  "motifs": [
+   {
+    "m": "scroll",
+    "x": 1392,
+    "y": 850,
+    "w": 320
+   }
+  ]
+ },
+ {
+  "name": "blat",
+  "bg": "#d1b475",
+  "tex": "gouache",
+  "fill": "rgba(90,63,44,0.2)",
+  "motifs": [
+   {
+    "m": "band",
+    "dir": "v",
+    "x": 34,
+    "y": 0,
+    "th": 52
+   }
+  ]
+ },
+ {
+  "name": "money",
+  "bg": "#e9d7b5",
+  "tex": "rag",
+  "fill": "rgba(90,63,44,0.15)",
+  "motifs": [
+   {
+    "m": "band",
+    "dir": "h",
+    "x": 0,
+    "y": 1036,
+    "th": 40
+   }
+  ]
+ },
+ {
+  "name": "market",
+  "bg": "#e9d7b5",
+  "tex": "rag",
+  "fill": "rgba(90,63,44,0.11)",
+  "motifs": [
+   {
+    "m": "rosette",
+    "x": 1540,
+    "y": -380,
+    "w": 760
+   }
+  ]
+ },
+ {
+  "name": "scale",
+  "bg": "#e9d7b5",
+  "tex": "rag",
+  "fill": "rgba(90,63,44,0.15)",
+  "motifs": [
+   {
+    "m": "band",
+    "dir": "v",
+    "x": 1834,
+    "y": 0,
+    "th": 52
+   }
+  ]
+ },
+ {
+  "name": "rivals",
+  "bg": "#e9d7b5",
+  "tex": "rag",
+  "fill": "rgba(90,63,44,0.15)",
+  "motifs": [
+   {
+    "m": "band",
+    "dir": "h",
+    "x": 0,
+    "y": 34,
+    "th": 52
+   }
+  ]
+ },
+ {
+  "name": "pilot",
+  "bg": "#e9d7b5",
+  "tex": "rag",
+  "fill": "rgba(90,63,44,0.14)",
+  "motifs": [
+   {
+    "m": "scroll",
+    "x": 128,
+    "y": 732,
+    "w": 620
+   }
+  ]
+ },
+ {
+  "name": "growth",
+  "bg": "#e9d7b5",
+  "tex": "rag",
+  "fill": "rgba(90,63,44,0.15)",
+  "motifs": [
+   {
+    "m": "corner",
+    "x": 0,
+    "y": 820,
+    "w": 260,
+    "rot": 270
+   }
+  ]
+ },
+ {
+  "name": "team",
+  "bg": "#e9d7b5",
+  "tex": "rag",
+  "fill": "rgba(90,63,44,0.15)",
+  "motifs": [
+   {
+    "m": "rosette",
+    "x": 885,
+    "y": 562,
+    "w": 200
+   }
+  ]
+ },
+ {
+  "name": "ask",
+  "bg": "#e9d7b5",
+  "tex": "rag",
+  "fill": "rgba(90,63,44,0.15)",
+  "motifs": [
+   {
+    "m": "tumar",
+    "x": 1040,
+    "y": 758,
+    "w": 150
+   }
+  ]
+ }
+]

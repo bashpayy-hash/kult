@@ -1,36 +1,145 @@
 {
  "date": "2026-11-29",
  "owner_quote": "Мне кажется, в Peach можно добавить текстуры на задний фон. Вот. И больше иллюстраций, мне кажется, типа вот в стиле других иллюстраций, просто их побольше. Вот, или каких-то типа казахских элементов, орнаментов, чтобы типа не так скучно было читать. Вот, в целом в хорошем направлении держится, да.",
- "deck": "https://claude.ai/artifact/BMejcuJGNB3HDhuXh9N1Vu (Slides, version 12)",
+ "deck": "https://claude.ai/artifact/BMejcuJGNB3HDhuXh9N1Vu (Slides, version 13)",
  "service": "Higgsfield gpt_image_2_6, quality high",
  "world": "Same as the site plates (design/illustrations/plates-2026-11-12.json): Rand 1954 — real photographed objects cut out and pasted on flat gouache, cotton wool for steam, snow and clouds, a cream tabletop strip. References: restaurant ca6681cd, cafe e09d9d89, chaikhana 5c6491a7, club 919e47c9.",
  "illustrations": {
-  "plate":      { "job": "cbdc09c5-3d7c-4a98-b22c-c7c01129b72b", "slide": "pain · 01 Бартер вслепую", "subject": "маска для сна на пустой тарелке, вилка и нож, облако из ваты; сиренево-синий", "blob": "edc321dde22ea680ee374ffe9ba0a742" },
-  "phone":      { "job": "6e51d58d-9f63-4dab-a286-ccf603a15631", "slide": "pain · 02 Бронь по звонку", "subject": "дисковый телефон, трубка снята, облако из ваты; шафран", "blob": "ce9608aeb47e2229605f5af1c237330b" },
-  "notebook":   { "job": "169131cd-1c04-4e6a-8244-541c084f5e3d", "slide": "pain · 03 Накладные в тетради", "subject": "тетрадь в клетку, карандаш, мятая накладная, помидор и укроп; бирюза", "blob": "42875002fe28afd0c3b969561e5dd5a2" },
-  "coins1":     { "job": "c77a2751-f4cc-494b-acf1-e284a19b57e8", "slide": "money · Осторожный", "subject": "одна низкая стопка монет под ватным снегом; оксблад", "blob": "554a9612a7584427c175798100a168a1" },
-  "coins2":     { "job": "fc95d9f2-049d-4899-b29b-ec774b31e345", "slide": "money · Базовый", "subject": "две стопки монет, вершины в ватном снегу", "blob": "3e55a0ee9a80582776314c27b3aa9d4f" },
-  "coins3":     { "job": "d7d59315-d123-40a4-b3c6-60c6c1641032", "slide": "money · Сильный", "subject": "три стопки хребтом, как Алатау", "blob": "f6640bc0c32f6e7dbf3d3bb4cde6577a" },
-  "cloudphone": { "job": "f77adcf8-3fa3-437c-a3ef-243bd34d4382", "slide": "benefit · платная сторис", "subject": "экран смартфона закрыт облаком из ваты — не видно, кто пришёл; томатный", "blob": "65874ada437707d0b500985e6254478d" },
-  "tea":        { "job": "a9483d17-2ee2-49b9-a0d9-27162345b3be", "slide": "team", "subject": "чайник и три пиалы с хлопковым узором, третья пустая — ждёт; лепёшка; красный войлок с каймой қошқар мүйіз", "blob": "4955f8a02b74ab0d1921c83d43b40d0e" },
-  "numeral-band": { "job": null, "slide": "pilot", "subject": "the existing paper numeral band (blob 85a5c146…) with the paper keyed out, so the rag texture shows through", "blob": "1cf51dacf1728741f5867f7693f1862f" }
+  "plate": {
+   "job": "cbdc09c5-3d7c-4a98-b22c-c7c01129b72b",
+   "slide": "pain · 01 Бартер вслепую",
+   "subject": "маска для сна на пустой тарелке, вилка и нож, облако из ваты; сиренево-синий",
+   "blob": "edc321dde22ea680ee374ffe9ba0a742"
+  },
+  "phone": {
+   "job": "6e51d58d-9f63-4dab-a286-ccf603a15631",
+   "slide": "pain · 02 Бронь по звонку",
+   "subject": "дисковый телефон, трубка снята, облако из ваты; шафран",
+   "blob": "ce9608aeb47e2229605f5af1c237330b"
+  },
+  "notebook": {
+   "job": "169131cd-1c04-4e6a-8244-541c084f5e3d",
+   "slide": "pain · 03 Накладные в тетради",
+   "subject": "тетрадь в клетку, карандаш, мятая накладная, помидор и укроп; бирюза",
+   "blob": "42875002fe28afd0c3b969561e5dd5a2"
+  },
+  "coins1": {
+   "job": "c77a2751-f4cc-494b-acf1-e284a19b57e8",
+   "slide": "money · Осторожный",
+   "subject": "одна низкая стопка монет под ватным снегом; оксблад",
+   "blob": "554a9612a7584427c175798100a168a1"
+  },
+  "coins2": {
+   "job": "fc95d9f2-049d-4899-b29b-ec774b31e345",
+   "slide": "money · Базовый",
+   "subject": "две стопки монет, вершины в ватном снегу",
+   "blob": "3e55a0ee9a80582776314c27b3aa9d4f"
+  },
+  "coins3": {
+   "job": "d7d59315-d123-40a4-b3c6-60c6c1641032",
+   "slide": "money · Сильный",
+   "subject": "три стопки хребтом, как Алатау",
+   "blob": "f6640bc0c32f6e7dbf3d3bb4cde6577a"
+  },
+  "cloudphone": {
+   "job": "f77adcf8-3fa3-437c-a3ef-243bd34d4382",
+   "slide": "benefit · платная сторис",
+   "subject": "экран смартфона закрыт облаком из ваты — не видно, кто пришёл; томатный",
+   "blob": "65874ada437707d0b500985e6254478d"
+  },
+  "tea": {
+   "job": "a9483d17-2ee2-49b9-a0d9-27162345b3be",
+   "slide": "team",
+   "subject": "чайник и три пиалы с хлопковым узором, третья пустая — ждёт; лепёшка; красный войлок с каймой қошқар мүйіз",
+   "blob": "4955f8a02b74ab0d1921c83d43b40d0e"
+  },
+  "numeral-band": {
+   "job": null,
+   "slide": "pilot",
+   "subject": "the existing paper numeral band (blob 85a5c146…) with the paper keyed out, so the rag texture shows through",
+   "blob": "1cf51dacf1728741f5867f7693f1862f"
+  }
  },
  "ornament": {
-  "band":    { "job": "b5baf63b-03e5-4860-8fc8-5cfe256268bd", "file": "ornament/koshkar-muiz-band-unit.svg", "how": "AI-cut felt border → one 449×320 repeat cut where the columns match exactly → potrace; tiles seamlessly as an SVG pattern" },
-  "rosette": { "job": "6557fef0-ba74-444e-a4f9-8b282e8ff1bc", "file": "ornament/koshkar-muiz-rosette.svg", "how": "AI-cut felt medallion → potrace" }
+  "band": {
+   "job": "b5baf63b-03e5-4860-8fc8-5cfe256268bd",
+   "file": "ornament/koshkar-muiz-band-unit.svg",
+   "how": "AI-cut felt border → one 449×320 repeat cut where the columns match exactly → potrace; tiles seamlessly as an SVG pattern"
+  },
+  "rosette": {
+   "job": "6557fef0-ba74-444e-a4f9-8b282e8ff1bc",
+   "file": "ornament/koshkar-muiz-rosette.svg",
+   "how": "AI-cut felt medallion → potrace"
+  },
+  "corner": {
+   "job": "bf4901af-7d6b-45cb-9b6e-259555ba946a",
+   "file": "ornament/corner.svg",
+   "what": "угол каймы сырмака"
+  },
+  "scroll": {
+   "job": "2cf37bc3-4be8-4a00-a985-d82769728412",
+   "file": "ornament/scroll.svg",
+   "what": "большая пара рогов на стебле"
+  },
+  "tumar": {
+   "job": "2ec39fac-01f8-4919-910a-906133a92429",
+   "file": "ornament/tumar.svg",
+   "what": "тұмар — треугольный оберег с кистями"
+  },
+  "tree": {
+   "job": "99a02c3f-7a4c-4cef-b82c-1bddadc2f005",
+   "file": "ornament/tree.svg",
+   "what": "дерево из рогов (пока не используется)"
+  },
+  "shanyrak": {
+   "job": "f7949c96-b7f7-483a-a93e-490877f9af59",
+   "file": "ornament/shanyrak.svg",
+   "what": "шаңырақ — венец юрты с рогами по кругу"
+  }
  },
  "texture": {
-  "rag":     { "job": "5b3c0729-bc5b-442b-9a9a-c2adb0e51a0d", "use": "paper and cream slides, strength 1.1–1.15" },
-  "gouache": { "job": "ba769e27-6181-4037-98fe-ca2877ae19c5", "use": "oxblood and gold slides, strength 1.8–2.2" },
-  "how": "flat slide colour + ornament tone-on-tone (render-bg.cjs, bg.json) → the scan's luminance, divided by its mean, multiplies the ground (tex.py). Scripts keep their scratchpad paths: reference, not a build step."
+  "rag": {
+   "job": "5b3c0729-bc5b-442b-9a9a-c2adb0e51a0d",
+   "use": "paper and cream slides, strength 1.1–1.15"
+  },
+  "gouache": {
+   "job": "ba769e27-6181-4037-98fe-ca2877ae19c5",
+   "use": "oxblood and gold slides, strength 1.8–2.2"
+  },
+  "how": "flat slide colour + its own motif tone-on-tone (render-grounds.cjs, grounds.json) → the scan's luminance, divided by its mean, multiplies the ground (tex2.py). Scripts keep their scratchpad paths: reference, not a build step."
  },
  "grounds": {
-  "paper-band":   "95659ea3db34c79c30a2063717cda177",
-  "paper-ros":    "571ef63ba38fecc78f59f5eb7cb7c4c5",
-  "paper-plain":  "2881fe20af240595e75d35026cc693c1",
-  "cream-band":   "e414eb9e572578d6792fefa5404de893",
-  "oxblood-band": "4a31dacc13667b5cab039be6a76c119b",
-  "gold-band":    "215ce50aaff1829cf17f09710bad4007"
+  "cover": "18a9ef6e4d43b853afed98685cd64df3",
+  "benefit": "b693d42feca7e3d45bdae7f4a93e5a1c",
+  "pain": "e8adbf73aeff4c126f66f0097120589c",
+  "how": "ee88094b000bcb213fe5e26ae71a1281",
+  "office": "c4cfb105d4a083a34337b07051d20d7b",
+  "blat": "70baef506f2db4040f22ba33d07226f7",
+  "money": "a697718def422649a9318c1f266e0cf1",
+  "market": "f32c6d057b116540d1e2617299056649",
+  "scale": "1759cf4fb38c3459458c6e6df307bd8e",
+  "rivals": "2d43c90ae95ee5e80f544bafa9119c5e",
+  "pilot": "fae86a2348308769fd3f73f0a4c92d7d",
+  "growth": "0f1b44627958d17ddfd18ed9d9ec3bf3",
+  "team": "a49507bbc874187d58d4149ccf205838",
+  "ask": "1240b92270a54619b114437f6c20b965"
  },
- "contrast": "Measured against the real pixels under each text run (2nd/98th percentile of the ground): no run below its WCAG limit; body text 5.0–8.0:1, worst 4.5:1 on a 64px figure (limit 3:1)."
+ "contrast": "Measured against the real pixels under each text run (2nd/98th percentile of the ground): no run below its WCAG limit; body text 5.0–8.0:1, worst 4.5:1 on a 64px figure (limit 3:1).",
+ "owner_quote_2": "Так, мне кажется, ты добавил однообразную, однообразные орнаменты вот в одном и том же месте на некоторых слайдах, там дела не делаются. Нужно разнообразие, чтобы все это было в разных местах, хорошо?",
+ "placement": {
+  "cover": "кайма чернилами между картинкой и бумагой",
+  "benefit": "углы сырмака: верх-лево и низ-право",
+  "pain": "кайма-разделитель над выводом",
+  "how": "шаңырақ встаёт из нижнего края справа",
+  "office": "пара рогов виньеткой под экраном",
+  "blat": "кайма вертикально по левому краю",
+  "money": "кайма по нижнему краю",
+  "market": "четверть розетки в правом верхнем углу",
+  "scale": "кайма вертикально по правому краю",
+  "rivals": "кайма по верхнему краю",
+  "pilot": "большая пара рогов в пустом поле слева внизу",
+  "growth": "угол сырмака слева внизу",
+  "team": "маленькая розетка под колонкой «Кого ищем»",
+  "ask": "тұмар рядом с итогом просьбы"
+ }
 }
