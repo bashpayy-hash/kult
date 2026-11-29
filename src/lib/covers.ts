@@ -78,9 +78,27 @@ export const COVER = {
 };
 
 
-/** Coca-Cola 1987: one documentary photograph of a market. */
+/**
+ * Coca-Cola 1987: one documentary photograph of a market — and, since
+ * 29 Nov 2026 («нужно как-то её combinate with our characters»), the three
+ * painted friends of the cover walking down its aisle, the same mixed media
+ * as the cover (design/plates/market-mix-2026-11-29.json).
+ */
 export const MARKET = {
-  src: "/plates/market-1400.webp",
-  srcSet: "/plates/market-800.webp 800w, /plates/market-1400.webp 1400w, /plates/market-2048.webp 2048w",
-  bg: "#473c31",
+  src: "/plates/market-mix-1400.webp",
+  srcSet: "/plates/market-mix-800.webp 800w, /plates/market-mix-1400.webp 1400w, /plates/market-mix-2048.webp 2048w",
+  bg: "#735b4a",
+};
+
+/**
+ * Tonight: beside the nearest free times on wide screens, the heroine on an
+ * evening Almaty street (pink tuff, an aryk, a street clock) looks at her
+ * phone while her friends wave from the café door. Fills the half of the
+ * row the list leaves empty (owner, 29 Nov 2026). Same mixed media.
+ */
+export const TONIGHT = {
+  src: "/plates/tonight-1000.webp",
+  srcSet: "/plates/tonight-640.webp 640w, /plates/tonight-1000.webp 1000w, /plates/tonight-1400.webp 1400w",
+  bg: "#7c5a4c",
+  focus: "62% 58%",
 };

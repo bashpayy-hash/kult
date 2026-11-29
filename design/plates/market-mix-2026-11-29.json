@@ -1,0 +1,25 @@
+{
+ "date": "2026-11-29",
+ "owner_quote": "Так, вот эта вот иллюстрация со старой Алматой, мне кажется, типа, нужно как-то ее combinate with, like, our characters that we have made. И там, типа, есть пустое пространство. Вот видишь, на втором скрине, типа, справа, типа, это можно как-то красиво обыграть. А так мне нравится, в каком направлении ты делаешь сайт, типа, очень-очень красиво, сильно.",
+ "service": "Higgsfield",
+ "model": "gpt_image_2_6 (quality high, 2k)",
+ "idea": "The cover's mixed media carried into two more places: the scene stays a real film photograph, only the three friends are painted. The heroine keeps the only gold ram's-horn earring; nobody holds a drink.",
+ "market": {
+  "job": "81e324f5-fa5b-4d91-8026-ce8cb961c615",
+  "rejected": "1efcb81b-9316-4c24-bdf7-fa40cd5f0a40 (the friends at the apple stall; busier, the aisle lost its depth)",
+  "references": ["34fb7a93-7a50-4c16-82e7-086e75393e87 (the documentary market, the scene)", "966c1e3d-d8ef-4107-a375-c4c288706500 (cover, the friends and the technique)"],
+  "subject": "the three friends walk down the market aisle toward the camera: the heroine with a paper bag of apples, the friend in the camel coat bites an apple, the friend with the bun holds a melon; sellers stay photographic",
+  "master": "design/plates/market-mix-2026-11-29/market-master.webp",
+  "site": ["public/plates/market-mix-800.webp", "public/plates/market-mix-1400.webp", "public/plates/market-mix-2048.webp"],
+  "replaces": "public/plates/market-*.webp (the photograph alone, kept in the repo)"
+ },
+ "tonight": {
+  "job": "9cafebef-bc56-439a-adcd-7f0857d7d0cc",
+  "rejected": "14dd0929-18e8-4df4-94f1-66e2269948ce (three friends over a phone at a crossing, Kok-Tobe behind; wider than tall, weaker in a narrow column)",
+  "references": ["5141482f-e3e6-4d47-bf91-6c573196a2e6 (tall cover)", "0ef18af7-ec5f-4272-a9bb-fdce51f0b7d7 (demo venue exterior: honeycomb screen, pink tuff)"],
+  "subject": "evening street: pink-tuff building, a café with an open door, an aryk, a street clock without numerals; the heroine walks in looking at her phone, her friends wave from the door",
+  "master": "design/plates/market-mix-2026-11-29/tonight-master.webp",
+  "site": ["public/plates/tonight-640.webp", "public/plates/tonight-1000.webp", "public/plates/tonight-1400.webp"],
+  "use": "home, #nearest, from 1280 px wide: right column as tall as the list (src/lib/covers.ts TONIGHT); hidden on phones and tablets"
+ }
+}

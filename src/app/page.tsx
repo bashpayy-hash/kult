@@ -8,7 +8,7 @@ import { MarkLine } from "@/components/Logo";
 import { listedCategories, listVenues, nextFreeSlots } from "@/lib/venueData";
 import { almatyNowMinutes, almatyToday, formatDay } from "@/lib/format";
 import { clock } from "@/lib/booking";
-import { CLUB_COVER, COVER, MARKET } from "@/lib/covers";
+import { CLUB_COVER, COVER, MARKET, TONIGHT } from "@/lib/covers";
 import { CATEGORIES, type Category } from "@/lib/types";
 import { CityMap, type MapCity } from "@/components/CityMap";
 import { Tick } from "@/components/Tick";
@@ -150,6 +150,10 @@ export default async function Overview({ searchParams }: { searchParams: Promise
 
         {nearest.length ? (
           <section id="nearest" aria-labelledby="nearest-title" className="px-edge scroll-mt-4 pb-6 pt-10 md:pt-14">
+            {/* Wide screens: the list keeps its 44rem; the half it left empty holds
+                tonight's picture, as tall as the list and flush with the page's right
+                edge (owner, 29 Nov 2026: «пустое пространство… справа… красиво обыграть»). */}
+            <div className="xl:grid xl:grid-cols-[minmax(0,44rem)_minmax(0,40rem)] xl:justify-between xl:gap-16">
             <div className="max-w-[44rem]">
                 {/* A small label over the list, not a section heading: the list is named by it. */}
                 <p id="nearest-title" className="enter label" style={{ ["--i" as string]: 4 }}>{C.nearestTitle}</p>
@@ -177,6 +181,10 @@ export default async function Overview({ searchParams }: { searchParams: Promise
                   </span>
                   <span aria-hidden="true" className="shrink-0 text-[20px] text-accent transition-transform duration-150 group-hover:translate-x-1">→</span>
                 </Link>
+            </div>
+            <div className="enter relative hidden overflow-hidden xl:block" style={{ ["--i" as string]: 6, background: TONIGHT.bg }}>
+              <img src={TONIGHT.src} srcSet={TONIGHT.srcSet} sizes="40rem" alt={C.tonightAlt} loading="lazy" className="absolute inset-0 h-full w-full object-cover" style={{ objectPosition: TONIGHT.focus }} />
+            </div>
             </div>
           </section>
         ) : null}
